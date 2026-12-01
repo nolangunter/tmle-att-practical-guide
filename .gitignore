@@ -1,0 +1,17 @@
+# Data-loading script for the controlled-access CRELES data (made from the template)
+00_plasmode_setup.R
+00_private_setup.R
+
+# Data and simulation output
+*.RData
+*.Rda
+*.rds
+sim_output/
+results/figures/
+
+# R / OS
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+.DS_Store
